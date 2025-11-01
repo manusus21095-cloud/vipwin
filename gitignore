@@ -1,0 +1,16 @@
+# Ignore environment file
+.env
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+*.egg-info/
+
+# Ignore venv
+venv/
+.venv/
